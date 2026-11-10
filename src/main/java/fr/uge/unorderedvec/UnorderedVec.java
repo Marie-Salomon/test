@@ -21,6 +21,7 @@ public final class UnorderedVec<T> extends AbstractCollection<T> {
 	@Override
 	public boolean add(T element) {
 		Objects.requireNonNull(element);
+			IO.print("on add");
 		if (size == elements.length) {
 			resize();
 		}
@@ -28,10 +29,11 @@ public final class UnorderedVec<T> extends AbstractCollection<T> {
 		size++;
 		return true;
 	}
-	
-	
+
+
 	private void resize() {
 		var length = elements.length;
+			IO.print("on resize");
 		if (length >= Integer.MAX_VALUE - 8) {
 			throw new IllegalStateException();
 		}
@@ -44,7 +46,7 @@ public final class UnorderedVec<T> extends AbstractCollection<T> {
 
 	public boolean remove(Object elem) {
 		Objects.requireNonNull(elem);
-
+		IO.print("on remove");
 		for (int index = 0; index < size; index++) {
 			if (elements[index].equals(elem)) {
 				elements[index] = elements[size - 1];
@@ -93,7 +95,7 @@ public final class UnorderedVec<T> extends AbstractCollection<T> {
       }
       @SuppressWarnings("unchecked")
       UnorderedVec<T> other = (UnorderedVec<T>) o;
-      
+
       if (size != other.size) {
           return false;
       }
@@ -116,11 +118,11 @@ public final class UnorderedVec<T> extends AbstractCollection<T> {
       }
       return hash;
   }
-	
+
 	private long countOccurrences(Object[] tab,int size, Object elem){
 		return Arrays.stream(tab,0,size).filter(e-> e.equals(elem)).count();
 	}
-	
+
 	@Override
 	public String toString() {
 		var str = new StringJoiner(", ", "<", ">");
