@@ -28,8 +28,8 @@ public final class UnorderedVec<T> extends AbstractCollection<T> {
 		size++;
 		return true;
 	}
-	
-	
+
+
 	private void resize() {
 		var length = elements.length;
 		if (length >= Integer.MAX_VALUE - 8) {
@@ -93,7 +93,7 @@ public final class UnorderedVec<T> extends AbstractCollection<T> {
       }
       @SuppressWarnings("unchecked")
       UnorderedVec<T> other = (UnorderedVec<T>) o;
-      
+
       if (size != other.size) {
           return false;
       }
@@ -116,11 +116,11 @@ public final class UnorderedVec<T> extends AbstractCollection<T> {
       }
       return hash;
   }
-	
+
 	private long countOccurrences(Object[] tab,int size, Object elem){
 		return Arrays.stream(tab,0,size).filter(e-> e.equals(elem)).count();
 	}
-	
+
 	@Override
 	public String toString() {
 		var str = new StringJoiner(", ", "<", ">");
@@ -130,3 +130,5 @@ public final class UnorderedVec<T> extends AbstractCollection<T> {
 		return str.toString();
 	}
 }
+
+"je veux juste tester mon serveurrrr"
