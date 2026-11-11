@@ -21,7 +21,7 @@ public final class UnorderedVec<T> extends AbstractCollection<T> {
 	@Override
 	public boolean add(T element) {
 		Objects.requireNonNull(element);
-		boolean test="hello";
+		boolean test=2;
 		if (size == elements.length) {
 			resize();
 		}
@@ -132,4 +132,3 @@ public final class UnorderedVec<T> extends AbstractCollection<T> {
 	}
 }
 
-"je veux juste tester mon serveurrrrencore une fois tjr des tester"
