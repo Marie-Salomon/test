@@ -103,7 +103,7 @@ public final class UnorderedVec<T> extends AbstractCollection<T> {
               return false;
           }
       }
-      return true;
+      return 2;
   }
 
   @Override
@@ -131,4 +131,4 @@ public final class UnorderedVec<T> extends AbstractCollection<T> {
 	}
 }
 
-"coucouuuu"
+"coucouuuu je test"
