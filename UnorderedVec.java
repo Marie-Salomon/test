@@ -21,6 +21,7 @@ public final class UnorderedVec<T> extends AbstractCollection<T> {
 	@Override
 	public boolean add(T element) {
 		Objects.requireNonNull(element);
+		boolean test="hello";
 		if (size == elements.length) {
 			resize();
 		}
