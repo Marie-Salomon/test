@@ -131,5 +131,3 @@ public final class UnorderedVec<T> extends AbstractCollection<T> {
 		return str.toString();
 	}
 }
-
-"coucouuuu je test"
