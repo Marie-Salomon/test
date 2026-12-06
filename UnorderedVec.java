@@ -81,13 +81,14 @@ public final class UnorderedVec<T> extends AbstractCollection<T> {
 				return element;
 			}
 		};
-	}
+	}//eh ba non
 
 	@Override
   public boolean equals(Object o) {
       if (this == o) {
           return true;
       }
+	  int a=0;
       if (!(o instanceof UnorderedVec<?>)) {
           return false;
       }
