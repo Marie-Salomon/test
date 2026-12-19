@@ -10,7 +10,7 @@ public sealed interface Article permits Beer, Lego {
 		if(str.length != 3) {
 			throw new IllegalArgumentException(line);
 		}
-		int a;
+		boolean a;
 		try {
             var quantity = Integer.parseInt(str[1]);
             return switch (str[0]) {
