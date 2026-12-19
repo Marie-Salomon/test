@@ -11,7 +11,7 @@ public record Beer(int quantity, BeerKind kind) implements Article {
 		}
 
 	}
-
+	/*je sais pas*/
 	/*public long price() {
 		return switch (kind) {
 		case BLONDE -> (long)quantity;
