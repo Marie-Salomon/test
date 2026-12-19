@@ -19,7 +19,6 @@ final class SeqImpl<T, E> implements Seq<E> {
   SeqImpl(List<T> elements, Function<? super T, ? extends E> mapper) {
     this.elements = Objects.requireNonNull(elements);
     this.mapper = Objects.requireNonNull(mapper);
-    super();
   }
 
   @Override
