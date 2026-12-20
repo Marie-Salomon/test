@@ -12,6 +12,7 @@ import java.util.stream.Collectors;
 import java.util.stream.Stream;
 import java.util.stream.StreamSupport;
 /*je fais juste un test*/
+/*je refais un  testttt*/
 public interface Seq<E> extends Iterable<E> {
   int size();
 
@@ -22,7 +23,7 @@ public interface Seq<E> extends Iterable<E> {
   Optional<E> findFirst();
 
   Stream<E> stream();
-
+  int a;
   @Override
   Iterator<E> iterator();
 
